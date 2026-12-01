@@ -166,6 +166,7 @@
 | [picgo-plugin-neon](https://github.com/rishi-raj-jain/picgo-plugin-neon)                                | An **uploader** for [Neon Object Storage](https://neon.com/docs/storage/overview), S3-compatible storage that branches with your Neon Postgres database. Supports sync delete from the album. Neon 对象存储图床，支持相册同步删除。  | :white_check_mark: | :white_check_mark: |
 | [picgo-plugin-bilibili-uploader](https://github.com/zhoucha/picgo-plugin-bilibili-uploader)                                | An **uploader** for [bilibili](https://www.bilibili.com/) ,适配新版接口的 B 站图床  | :white_check_mark: | :white_check_mark: |
 | [picgo-plugin-tutu-uploader](https://github.com/zhoucha/picgo-plugin-tutu-uploader)                                | An **uploader** for [tutu](https://tutu.to/) ,适配兔兔图床  | :white_check_mark: | :white_check_mark: |
+| [picgo-plugin-tucang](https://github.com/nickbears/picgo-plugin-tucang) | An **uploader** for [Tucang](https://tucang.cc) free image hosting. Supports folder selection and sync-deleting the cloud image when removing it from the PicGo album. 图仓免费图床，支持上传文件夹选择与相册删除时同步删除云端图片。 | :white_check_mark: | :white_check_mark: |
 
 ## :hammer_and_wrench: Plugin for Other APPs
 
