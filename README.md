@@ -179,6 +179,7 @@
 | [atom-picgo](https://atom.io/packages/atom-picgo)                                                  | An Atom Editor plugin of PicGo                                                           |
 | [obsidian-image-auto-upload-plugin](https://github.com/renmu123/obsidian-image-auto-upload-plugin) | An Obsidian Editor plugin of PicGo and PicGo-Core                                        |
 | [raycast-extension-picgo](https://github.com/RUBisco0211/raycast-extension-picgo.git)              | A Raycast extension to upload images via PicGo-Core                                      |
+| [picgo-vscode-scanning](https://github.com/MuShan-bit/picgo-vscode-scanning)                       | A VS Code extension that scans the current `.md` or `.mdx` file, uploads all local image references (Markdown images, HTML/MDX image tags, Obsidian embeds) to PicGo Server, and replaces them with the uploaded URLs. |
 
 ## :package: Project using PicGo-Core
 
