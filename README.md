@@ -168,6 +168,7 @@
 | [picgo-plugin-tutu-uploader](https://github.com/zhoucha/picgo-plugin-tutu-uploader)                                | An **uploader** for [tutu](https://tutu.to/) ,适配兔兔图床  | :white_check_mark: | :white_check_mark: |
 | [picgo-plugin-tucang](https://github.com/nickbears/picgo-plugin-tucang) | An **uploader** for [Tucang](https://tucang.cc) free image hosting. Supports folder selection and sync-deleting the cloud image when removing it from the PicGo album. 图仓免费图床，支持上传文件夹选择与相册删除时同步删除云端图片。 | :white_check_mark: | :white_check_mark: |
 | [picgo-plugin-notion-migrator](https://github.com/PicGo/picgo-plugin-notion-migrator)                   | A plugin for migrating images uploaded to Notion to your PicGo image host and switching the blocks to external links in place, freeing Notion storage. 把上传到 Notion 的图片迁移到 PicGo 图床，原地替换为外链，释放 Notion 存储空间。 **[PicGo / PicGo-Core v3.0.0+]** | :white_check_mark: | :white_check_mark: |
+| [picgo-plugin-hash-deduplication](https://github.com/MuShan-bit/picgo-plugin-hash-deduplication)        | An **uploader** plugin with SHA-256 content-based cross-device deduplication for GitHub, Aliyun OSS, and Tencent Cloud COS (with optimistic concurrency & i18n). 基于 SHA-256 内容哈希的跨设备图床去重插件，支持 GitHub、阿里云 OSS 与腾讯云 COS。 | :white_check_mark: | :white_check_mark: |
 
 ## :hammer_and_wrench: Plugin for Other APPs
 
