@@ -44,7 +44,7 @@
 
 # Awesome-PicGo 
 
-> A collection of awesome project using [PicGo](https://github.com/PicGo/PicGo-Core).
+> A collection of awesome project using [PicGo](https://github.com/PicGo/PicGo-Core). [Website](https://picgo.app/) · [Plugin development guide](https://docs.picgo.app/core/dev-guide/cli)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Molunerfinn/test/master/picgo/New%20LOGO-150.png" alt="">
