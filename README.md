@@ -181,6 +181,7 @@
 | [obsidian-image-auto-upload-plugin](https://github.com/renmu123/obsidian-image-auto-upload-plugin) | An Obsidian Editor plugin of PicGo and PicGo-Core                                        |
 | [raycast-extension-picgo](https://github.com/RUBisco0211/raycast-extension-picgo.git)              | A Raycast extension to upload images via PicGo-Core                                      |
 | [picgo-vscode-scanning](https://github.com/MuShan-bit/picgo-vscode-scanning)                       | A VS Code extension that scans the current `.md` or `.mdx` file, uploads all local image references (Markdown images, HTML/MDX image tags, Obsidian embeds) to PicGo Server, and replaces them with the uploaded URLs. |
+| [obsidian-plugin-picgo](https://github.com/PicGo/obsidian-plugin-picgo)                            | The official PicGo plugin for Obsidian. Automatically uploads images via PicGo Cloud, the PicGo app, or PicGo-Core, and publishes notes to PicGo Pages. [Obsidian community plugin](https://community.obsidian.md/plugins/picgo) |
 
 ## :package: Project using PicGo-Core
 
